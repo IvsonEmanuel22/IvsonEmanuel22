@@ -13,13 +13,12 @@ Gosto de criar projetos práticos e de aprender fazendo. Estou aberto a oportuni
 ## 🛠️ Tecnologias que uso
 
 <p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
@@ -28,9 +27,8 @@ Gosto de criar projetos práticos e de aprender fazendo. Estou aberto a oportuni
 | Projeto | O que é | Tecnologias | Link |
 |---|---|---|---|
 | **Klipo** | App para Windows que transforma vídeos longos em cortes verticais com legenda animada, com IA rodando no próprio computador. Tem atualização automática. | Desktop · IA | [Downloads](https://github.com/IvsonEmanuel22/klipo-releases) |
-| **Copa 2026 Team Builder** | App Flutter (mobile e web) para montar escalações, com login, jogadores personalizados e formações. | Flutter · Dart | [Demo online](https://flutter-gilt.vercel.app) |
-| **Contamigos** | Jogo educativo para praticar matemática (adição, subtração, multiplicação, divisão e expressões). | JavaScript · Node.js | 🔒 privado |
-| **Exercícios da faculdade** | Trabalhos de POO (Java), Desenvolvimento Web e Flutter. | Java · HTML · CSS · JS · Flutter | [Repositório](https://github.com/IvsonEmanuel22/Faculdade) |
+| **Contamigos** | Jogo educativo para praticar matemática (adição, subtração, multiplicação, divisão e expressões). | JavaScript · Node.js · Cloudflare Workers | 🔒 privado |
+| **Exercícios da faculdade** | Trabalhos de POO (Java) e Desenvolvimento Web. | Java · HTML · CSS · JS | [Repositório](https://github.com/IvsonEmanuel22/Faculdade) |
 
 > 🔒 Os repositórios privados podem ser mostrados em entrevistas, mediante solicitação.
 
