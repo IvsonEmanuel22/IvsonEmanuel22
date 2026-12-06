@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Ivson Emanuel 👋</h1>
+<h1 align="center">Olá, eu sou o Ivson Emanuel Rufino Da Silva 👋</h1>
 
 <p align="center"><b>Graduado em Análise e Desenvolvimento de Sistemas (UNINASSAU)</b><br>
 Gosto de criar projetos práticos e de aprender fazendo. Estou aberto a oportunidades na área de desenvolvimento.</p>
