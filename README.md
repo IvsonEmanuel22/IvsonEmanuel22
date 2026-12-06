@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Ivson Emanuel 👋</h1>
 
-<p align="center"><b>Desenvolvedor em formação (Análise e Desenvolvimento de Sistemas · UNINASSAU)</b><br>
-Crio apps <b>mobile, web e jogos</b> — do protótipo à publicação, incluindo backend na nuvem.</p>
+<p align="center"><b>Graduado em Análise e Desenvolvimento de Sistemas (UNINASSAU)</b><br>
+Gosto de criar projetos práticos e de aprender fazendo. Estou aberto a oportunidades na área de desenvolvimento.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ivson-emanuel-b3157a409/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -10,47 +10,33 @@ Crio apps <b>mobile, web e jogos</b> — do protótipo à publicação, incluind
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Tecnologias que uso
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Roblox_(Luau)-000000?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos
 
-| Projeto | O que é | Stack | Link |
+| Projeto | O que é | Tecnologias | Link |
 |---|---|---|---|
-| **Klipo** | App para Windows que transforma vídeos longos em cortes verticais com legenda animada, usando IA rodando no próprio PC. Com atualização automática. | Desktop · IA | [Downloads](https://github.com/IvsonEmanuel22/klipo-releases) |
-| **Copa 2026 Team Builder** | App Flutter (mobile e web) para montar escalações com login, jogadores personalizados e formações táticas. | Flutter · Dart | [Demo online](https://flutter-gilt.vercel.app) |
-| **Bafo** | Álbum de figurinhas pixeladas do Brasil, com backend serverless e banco de dados na nuvem. | Cloudflare Workers · D1 · React · TypeScript | 🔒 privado |
-| **Fusion Zoo** | Jogo de coleção e fusão para Roblox, com servidor autoritativo, economia balanceada e suíte de testes automatizados. | Luau · Roblox | 🔒 privado |
-| **LiveArena** | Jogos interativos controlados pelo chat, curtidas e presentes de lives do TikTok, em tempo real. | Electron · Node.js | 🔒 privado |
-| **Contamigos** | Jogo educativo 2.5D de sobrevivência para praticar matemática (adição a expressões). | JavaScript · Node.js · Workers | 🔒 privado |
+| **Klipo** | App para Windows que transforma vídeos longos em cortes verticais com legenda animada, com IA rodando no próprio computador. Tem atualização automática. | Desktop · IA | [Downloads](https://github.com/IvsonEmanuel22/klipo-releases) |
+| **Copa 2026 Team Builder** | App Flutter (mobile e web) para montar escalações, com login, jogadores personalizados e formações. | Flutter · Dart | [Demo online](https://flutter-gilt.vercel.app) |
+| **Contamigos** | Jogo educativo para praticar matemática (adição, subtração, multiplicação, divisão e expressões). | JavaScript · Node.js | 🔒 privado |
+| **Exercícios da faculdade** | Trabalhos de POO (Java), Desenvolvimento Web e Flutter. | Java · HTML · CSS · JS · Flutter | [Repositório](https://github.com/IvsonEmanuel22/Faculdade) |
 
-> 🔒 Os repositórios privados podem ser apresentados em entrevistas técnicas, mediante solicitação.
+> 🔒 Os repositórios privados podem ser mostrados em entrevistas, mediante solicitação.
 
-## 📚 Formação e aprendizado
+## 🎓 Formação
 
-- **Análise e Desenvolvimento de Sistemas** — UNINASSAU (4º período)
-- Programação Orientada a Objetos (Java), Desenvolvimento Web e Flutter — [repositório de exercícios](https://github.com/IvsonEmanuel22/Faculdade)
-
-## 🧩 Competências
-
-- **Mobile:** Flutter, Dart, publicação de apps
-- **Web:** React, TypeScript, HTML/CSS, APIs serverless
-- **Backend e dados:** Node.js, Cloudflare Workers, D1 (SQLite), migrações de banco
-- **Jogos:** game design educativo, Roblox/Luau, arquitetura cliente-servidor
-- **Qualidade:** testes automatizados, versionamento com Git/GitHub, documentação
+- **Análise e Desenvolvimento de Sistemas** — UNINASSAU (concluído; diploma em andamento)
 
 ## 📊 Atividade no GitHub
 
